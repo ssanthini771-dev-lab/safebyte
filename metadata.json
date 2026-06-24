@@ -1,0 +1,6 @@
+{
+  "name": "SafeByte",
+  "description": "An interactive, elegant cryptographic applet featuring high-performance file and text encryption, secure classical ciphers, and robust encoding suites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbars */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Neon Styles */
+.neon-glow-bg {
+  background: radial-gradient(circle at 10% 20%, rgba(217, 70, 239, 0.04) 0%, transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(59, 130, 246, 0.05) 0%, transparent 45%),
+              radial-gradient(circle at 50% 50%, rgba(133, 22, 170, 0.03) 0%, transparent 50%),
+              #f8fafc;
+}
+
+/* Perfect Glowing Gradient Border Card */
+.neon-gradient-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03),
+              0 1px 3px rgba(0, 0, 0, 0.01),
+              0 0 40px rgba(217, 70, 239, 0.02);
+}
+
+.neon-gradient-card::before {
+  content: '';
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 25.5px;
+  background: linear-gradient(135deg, rgba(217, 70, 239, 0.3) 0%, rgba(59, 130, 246, 0.3) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Subtler glowing card */
+.neon-glow-box {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02),
+              0 0 20px rgba(217, 70, 239, 0.03);
+}
